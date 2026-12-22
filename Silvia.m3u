@@ -9,25 +9,25 @@ http://45.188.229.33:8000/play/a0vj/index.m3u8
 http://181.79.87.132:8000/play/a0e4/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.RTS.ec" tvg-chno=4 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/rts-mediano.png",RTS
-http://205.235.6.29:8000/play/a0yi/index.m3u8
+http://45.188.229.33:8000/play/a1iu/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Teleamazonas.sv" tvg-chno=5 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/teleamazonas-mediano.png",TELEAMAZONAS
-http://205.235.6.29:8000/play/a0yd/index.m3u8
+http://45.188.229.33:8000/play/a1gk/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Discovery.Channel.(Chile).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_channel-mediano.png",Discovery Channel
 http://45.188.229.33:8000/play/a1jw/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Ecuador.TV.ec" tvg-chno=7 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/ecuador_tv-mediano.png",ECUADOR TV
-http://205.235.6.29:8000/play/a0ye/index.m3u8
+http://45.188.229.33:8000/play/a1gl/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Gamavisión.ec" tvg-chno=8 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/gamavision-mediano.png",GAMAVISIÓN
-http://205.235.6.29:8000/play/a0yf/index.m3u8
+http://45.188.229.33:8000/play/a1it/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.DW.(Latinoamérica).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/deutsche_welle-mediano.png",DW
 http://45.188.229.33:8000/play/a0xb/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.TC.Televisión.ec" tvg-chno=10 tvg-logo="https://multimediatc.s3.amazonaws.com/web+wordpress/logos+y+demas/logotc+(1).png",TC TELEVISIÓN 
-http://205.235.6.29:8000/play/a0yg/index.m3u8
+http://45.188.229.33:8000/play/a1gn/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/wZzD2mLp/oromartvec.png",OROMAR TV
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
