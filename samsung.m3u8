@@ -3,37 +3,34 @@
 http://181.79.87.132:8000/play/a0aq/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Ecuavisa.(Ecuador).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/ecuavisa-mediano.png",ECUAVISA HD
-http://181.78.197.59:8000/play/a04e/index.m3u8
+http://181.79.87.132:8000/play/a0bv/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.National.Geographic.(Centro).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/national_geographic_latinoamerica-mediano.png", NATGEO HD
 http://181.79.87.132:8000/play/a0as/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.RTS.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/rts-mediano.png",RTS HD HD
-http://205.235.6.29:8000/play/a0yi/index.m3u8
+http://181.79.87.132:8000/play/a0bf/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Teleamazonas.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/teleamazonas-mediano.png",TELEAMAZONAS HD
-http://205.235.6.29:8000/play/a0yd/index.m3u8
+http://181.79.87.132:8000/play/a0bw/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Space.(Sur).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/space-mediano.png",SPACE HD
 http://181.79.87.132:8000/play/a0b1/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Ecuador.TV.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/ecuador_tv-mediano.png",ECUADOR TV HD
-http://205.235.6.29:8000/play/a0ye/index.m3u8
+http://45.188.229.33:8000/play/a1gl/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Gamavisión.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/gamavision-mediano.png",GAMAVISIÓN HD
-http://205.235.6.29:8000/play/a0yf/index.m3u8
+http://45.188.229.33:8000/play/a1it/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Warner.TV.(Chile).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/warner_tv-mediano.png",WARNER HD
 http://181.79.87.132:8000/play/a0ay/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.TC.Televisión.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tc_television-mediano.png",TC TELEVISIÓN HD
-http://205.235.6.29:8000/play/a0yg/index.m3u8
+http://181.79.87.132:8000/play/a0bs/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/wZzD2mLp/oromartvec.png",OROMAR TV HD
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/cKcDbQXd/tvcec.png",TVC HD
-http://205.235.6.29:8000/play/a0yh/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="Canal.Cartoon.Network.(Atlántico.Norte).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/cartoon_network_latinoamerica-mediano.png",CARTOON NETWORK HD
 http://179.43.96.253:8000/play/a2b4/index.m3u8
