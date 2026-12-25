@@ -45,7 +45,7 @@ http://179.43.96.253:8000/play/a1tb/index.m3u8
 http://179.43.96.253:8000/play/a22v/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Star.Channel.(Centro).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/star_channel-mediano.png",STAR CHANEL HD
-http://45.188.229.33:8000/play/a10i/index.m3u8
+http://179.43.96.253:8000/play/a1y0/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Cinemax.(Chile).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/cinemax_latinoamerica-mediano.png",CINEMAX HD
 http://179.43.96.253:8000/play/a26k/index.m3u8
